@@ -1,12 +1,8 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=8DBB9A&center=true&vCenter=true&width=520&lines=Hi%2C+I%27m+Adhyan;I+build+useful+software)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=8DBB9A&center=true&vCenter=true&width=900&lines=Hey%2C+I%27m+Adhyan.;I+break+things%2C+build+things%2C+and+learn+how+they+work.;Currently+exploring+backend+systems%2C+AI%2C+and+distributed+computing.)](https://git.io/typing-svg)
 
 # Adhyan Negi
 
-Full stack developer who enjoys building useful software from the interface through the API to the data layer.
-
-I’m especially interested in backend engineering: designing clear APIs, modeling data, using caching and queues thoughtfully, and making services reliable as they grow. I also explore distributed systems, search, application security, and practical AI.
-
-I like turning those ideas into complete products: responsive applications, data-backed dashboards, fast search experiences, and tools that make complex information easier to act on. I value systems that are understandable, useful, and dependable.
+I build full-stack products from the interface through APIs and data systems. I enjoy turning ideas into clear, dependable tools, then digging into the engineering choices behind them.
 
 <p align="center">
   <a href="https://adhyan-25.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-183d36?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -16,7 +12,7 @@ I like turning those ideas into complete products: responsive applications, data
 
 ## 🔎 Areas I explore
 
-Backend systems · API design · Distributed systems · Caching · Search · Application security · Practical AI
+Backend systems · API design · Distributed computing · Caching · Search · Application security · Practical AI
 
 ## 🧰 Skills & tools
 
