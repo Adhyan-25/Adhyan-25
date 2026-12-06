@@ -5,7 +5,7 @@
 I build full-stack products from the interface through APIs and data systems. I enjoy turning ideas into clear, dependable tools, then digging into the engineering choices behind them.
 
 <p align="center">
-  <a href="https://adhyan-25.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-183d36?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-mocha-phi-xhl5xlv3sa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-183d36?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://adhyan-25.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/Resume-View-183d36?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/Adhyan-Negi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-183d36?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
@@ -13,6 +13,13 @@ I build full-stack products from the interface through APIs and data systems. I 
 ## 🔎 Areas I explore
 
 Backend systems · API design · Distributed computing · Caching · Search · Application security · Practical AI
+
+## Projects
+
+- [**APIGuard**](https://github.com/Soul-Ninja/APIGuard) — scans API authorization boundaries with two identities and maps resource relationships. [Live demo](https://apiguard-ten.vercel.app/)
+- [**Divagram**](https://github.com/Adhyan-25/Divagram) — compares purchases, savings goals, job offers, and relocations against a personal budget. [Live demo](https://divagram.vercel.app/)
+- [**UPI Fraud Pattern Detector**](https://github.com/Adhyan-25/upi-fraud-mern) — explores suspicious patterns in synthetic UPI transactions for human review. [UI preview](https://upi-fraud-mern.vercel.app/)
+- [**Smart Search Engine**](https://github.com/Adhyan-25/smart-search-engine) — experiments with autocomplete, caching, rate limits, and scalable search APIs. [Frontend preview](https://smart-search-engine-adhyan-25.vercel.app/)
 
 ## 🧰 Skills & tools
 
