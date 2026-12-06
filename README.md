@@ -72,35 +72,47 @@ I'm a B.Tech Computer Science student interested in building reliable backend sy
 
 ### [Smart Search Engine](https://github.com/Adhyan-25/smart-search-engine)
 
-A backend-focused search and autocomplete platform exploring data structures and scalable request handling.
+Search and autocomplete platform exploring scalable backend patterns. [Live preview](https://smart-search-engine-adhyan-25.vercel.app)
 
-**Live UI preview:** [Open Smart Search Engine](https://smart-search-engine-adhyan-25.vercel.app) · The search API still needs its MongoDB and Redis services connected.
+<details>
+<summary>Project details</summary>
 
-- **Core concepts:** Trie autocomplete, LRU caching, Bloom filters, consistent hashing, Redis-backed token-bucket rate limiting, and queued analytics.
-- **Infrastructure:** Node.js, Express, MongoDB, Redis, BullMQ, Docker Compose, and Nginx.
-- **Focus:** Benchmarking design trade-offs and understanding behaviour under changing workloads.
+Trie autocomplete, LRU caching, Bloom filters, consistent hashing, Redis-backed rate limiting, and queued analytics. The live deployment currently shows the frontend; MongoDB and Redis are not connected to its API.
+
+</details>
 
 ### [UPI Fraud Pattern Detector](https://github.com/Adhyan-25/upi-fraud-mern)
 
-A prototype dashboard for reviewing suspicious patterns in synthetic UPI-style transactions.
+A dashboard prototype for reviewing suspicious patterns in synthetic UPI-style transactions. [Live preview](https://upi-fraud-mern.vercel.app)
 
-**Live UI preview:** [Open the dashboard](https://upi-fraud-mern.vercel.app) · Analysis requires its API, MongoDB and Python detection service to be deployed and connected. It is not a real-world fraud enforcement system.
+<details>
+<summary>Project details</summary>
 
-### [AutoCryp](https://github.com/Adhyan-25/Autocryp)
+Built with React, Express, MongoDB and a Python detection service. The Vercel deployment currently serves the UI; the API and data services are not connected. This is not a real-world fraud enforcement system.
 
-A Bitcoin transaction-flow visualisation tool for exploring addresses and tracing transaction relationships.
+</details>
 
-- **Focus:** Blockchain data, interactive graph exploration, and transaction details.
-- **Stack:** React, TypeScript, Vite, and D3.js.
+### [APIGuard](https://github.com/Soul-Ninja/APIGuard)
+
+API authorization scanner with a hosted, pixel-art security dashboard. [Live demo](https://soul-ninja.github.io/APIGuard/)
+
+<details>
+<summary>Project details</summary>
+
+Uses two identities to check authorization boundaries, maps resource dependencies, streams audit replays, and supports CI findings through SARIF and pull request summaries.
+
+</details>
 
 ### [Divagram](https://github.com/Adhyan-25/Divagram)
 
-A personal finance and relocation decision app.
+Personal finance and relocation decision app. [Live preview](https://divagram.vercel.app)
 
-**Live UI preview:** [Open Divagram](https://divagram.vercel.app) · The API is not connected to this Vercel deployment yet.
+<details>
+<summary>Project details</summary>
 
-- **Focus:** Budgeting, financial planning, and location-aware cost comparisons.
-- **Stack:** MERN-oriented web application.
+Compare purchases, job offers and moves against a budget, savings goals and constraints. The Vercel deployment currently serves the UI; its API is not connected yet.
+
+</details>
 
 ### [ADHYAN.EXE — Portfolio](https://adhyan-25.github.io/portfolio/)
 
