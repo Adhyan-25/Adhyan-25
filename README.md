@@ -2,15 +2,22 @@
 
 # Adhyan Negi
 
-Full stack developer focused on backend systems, APIs, and practical AI.
+Full stack developer who enjoys building useful software from the interface through the API to the data layer.
 
-🌐 [Portfolio](https://adhyan-25.github.io/portfolio/) · 📄 [Resume](https://adhyan-25.github.io/portfolio/resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/Adhyan-Negi/)
+I’m especially interested in backend engineering: designing clear APIs, modeling data, using caching and queues thoughtfully, and making services reliable as they grow. I also explore distributed systems, search, application security, and practical AI.
 
-## 🚀 Projects
+I like turning those ideas into complete products: responsive applications, data-backed dashboards, fast search experiences, and tools that make complex information easier to act on. I value systems that are understandable, useful, and dependable.
 
-- 🛡️ [APIGuard](https://github.com/Soul-Ninja/APIGuard) — API authorization scanner. [Live demo](https://apiguard-ten.vercel.app/)
-- 📊 [Divagram](https://github.com/Adhyan-25/Divagram) — personal finance and relocation planning. [Live app](https://divagram.vercel.app/)
+<p align="center">
+  <a href="https://adhyan-25.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-183d36?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://adhyan-25.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/Resume-View-183d36?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+  <a href="https://www.linkedin.com/in/Adhyan-Negi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-183d36?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-## 🧰 Skills
+## 🔎 Areas I explore
+
+Backend systems · API design · Distributed systems · Caching · Search · Application security · Practical AI
+
+## 🧰 Skills & tools
 
 [![Skills: Java, JavaScript, TypeScript, Python, React, Node.js, MongoDB, Redis, Docker, Git](https://skillicons.dev/icons?i=java,js,ts,py,react,nodejs,mongodb,redis,docker,git&perline=10)](https://skillicons.dev)
