@@ -5,7 +5,7 @@
 I build full-stack products from the interface through APIs and data systems. I enjoy turning ideas into clear, dependable tools, then digging into the engineering choices behind them.
 
 <p align="center">
-  <a href="https://portfolio-mocha-phi-xhl5xlv3sa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-183d36?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://adhyan-25.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-183d36?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://adhyan-25.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/Resume-View-183d36?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/Adhyan-Negi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-183d36?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
