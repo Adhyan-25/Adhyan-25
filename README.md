@@ -74,9 +74,17 @@ I'm a B.Tech Computer Science student interested in building reliable backend sy
 
 A backend-focused search and autocomplete platform exploring data structures and scalable request handling.
 
+**Live UI preview:** [Open Smart Search Engine](https://smart-search-engine-adhyan-25.vercel.app) · The search API still needs its MongoDB and Redis services connected.
+
 - **Core concepts:** Trie autocomplete, LRU caching, Bloom filters, consistent hashing, Redis-backed token-bucket rate limiting, and queued analytics.
 - **Infrastructure:** Node.js, Express, MongoDB, Redis, BullMQ, Docker Compose, and Nginx.
 - **Focus:** Benchmarking design trade-offs and understanding behaviour under changing workloads.
+
+### [UPI Fraud Pattern Detector](https://github.com/Adhyan-25/upi-fraud-mern)
+
+A prototype dashboard for reviewing suspicious patterns in synthetic UPI-style transactions.
+
+**Live UI preview:** [Open the dashboard](https://upi-fraud-mern.vercel.app) · Analysis requires its API, MongoDB and Python detection service to be deployed and connected. It is not a real-world fraud enforcement system.
 
 ### [AutoCryp](https://github.com/Adhyan-25/Autocryp)
 
@@ -87,7 +95,9 @@ A Bitcoin transaction-flow visualisation tool for exploring addresses and tracin
 
 ### [Divagram](https://github.com/Adhyan-25/Divagram)
 
-A personal finance and relocation-advice web app concept.
+A personal finance and relocation decision app.
+
+**Live UI preview:** [Open Divagram](https://divagram.vercel.app) · The API is not connected to this Vercel deployment yet.
 
 - **Focus:** Budgeting, financial planning, and location-aware cost comparisons.
 - **Stack:** MERN-oriented web application.
