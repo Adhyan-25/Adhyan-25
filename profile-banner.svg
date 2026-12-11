@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="300" viewBox="0 0 1600 300" role="img" aria-labelledby="title desc">
-<title id="title">Adhyan — backend and AI engineering</title>
+<title id="title">Adhyan Negi — Software Developer</title>
 <desc id="desc">A dark cinematic pixel-art landscape with an ascending staircase of glowing teal voxel blocks and subtle digital particles.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#05090d"/><stop offset=".55" stop-color="#0b171b"/><stop offset="1" stop-color="#071014"/></linearGradient>
@@ -27,7 +27,7 @@
 <g fill="none" stroke="#3bd6ce" stroke-opacity=".55"><path d="M36 36H88M36 36V88M1512 36H1564M1564 36V88M36 264H88M36 212V264M1512 264H1564M1564 212V264"/></g>
 <text x="112" y="128" fill="#f0f7f6" font-family="Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="1">ADHYAN <tspan fill="#42e4d7">NEGI</tspan></text>
 <path d="M116 151H182" stroke="#42e4d7" stroke-width="5"/>
-<text x="116" y="194" fill="#d5e3e2" font-family="Arial,sans-serif" font-size="24" letter-spacing="2">BACKEND ENGINEERING  ·  AI SYSTEMS  ·  DISTRIBUTED SYSTEMS</text>
-<text x="116" y="230" fill="#83aaa8" font-family="monospace" font-size="15" letter-spacing="2">BUILDING SYSTEMS THAT SCALE</text>
+<text x="116" y="194" fill="#d5e3e2" font-family="Arial,sans-serif" font-size="24" letter-spacing="2">SOFTWARE DEVELOPER</text>
+<text x="116" y="230" fill="#83aaa8" font-family="monospace" font-size="15" letter-spacing="2">AI  /  BACKEND  /  FRONTEND</text>
 <rect width="1600" height="300" fill="url(#grid)"/>
 </svg>

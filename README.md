@@ -1,8 +1,10 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=8DBB9A&center=true&vCenter=true&width=900&lines=Hey%2C+I%27m+Adhyan.;I+break+things%2C+build+things%2C+and+learn+how+they+work.;Currently+exploring+backend+systems%2C+AI%2C+and+distributed+computing.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=8DBB9A&center=true&vCenter=true&width=900&lines=Hey%2C+I%27m+Adhyan.+Software+Developer.;I+break+things%2C+build+things%2C+and+learn+how+they+work.;Currently+exploring+backend+systems%2C+AI%2C+and+distributed+computing.)](https://git.io/typing-svg)
 
 # Adhyan Negi
 
-I build full-stack products from the interface through APIs and data systems. I enjoy turning ideas into clear, dependable tools, then digging into the engineering choices behind them.
+**Software Developer**
+
+I’ve built projects across AI, backend systems, and frontend development. I like making useful tools and understanding how they work, from the interface to the APIs and data behind it.
 
 <p align="center">
   <a href="https://adhyan-25.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-183d36?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
