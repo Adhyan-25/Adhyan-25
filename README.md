@@ -18,9 +18,9 @@ Backend systems · API design · Distributed computing · Caching · Search · A
 
 ## Featured projects
 
-- [**Halodive**](https://github.com/Adhyan-25/halodive) — answers questions about your screen and runs Windows shortcuts by voice. [See it in action](https://github.com/Adhyan-25/halodive#readme)
-- [**Inference Engine**](https://github.com/Adhyan-25/inference-engine) — runs Qwen2.5-0.5B-Instruct offline on a Windows CPU with a C++20 transformer implementation and a Rust tokenizer.
-- [**Halo**](https://github.com/Adhyan-25/HALO) — routes steps between local and cloud AI models, checks citations, and retries failed steps. [Live demo](https://halo-adhyan-25.vercel.app/)
+- [**Halodive**](https://github.com/Adhyan-25/halodive) — a Windows voice-and-screen assistant I built on top of Freefall. It answers questions about the active window and runs supported shortcuts without calling a model. [Watch the demo](https://github.com/Adhyan-25/halodive/blob/main/docs/media/halodive-api.gif)
+- [**Inference Engine**](https://github.com/Adhyan-25/inference-engine) — runs Qwen2.5-0.5B-Instruct offline on a Windows CPU with a C++20 transformer and a Rust tokenizer. [Build and run locally](https://github.com/Adhyan-25/inference-engine#run-the-cpu-model)
+- [**Halo**](https://github.com/Adhyan-25/HALO) — breaks tasks into steps, routes them to local or cloud models, and shows which model handled each step. [Try the cloud Workbench](https://halo-adhyan-25.vercel.app/workbench)
 - [**APIGuard**](https://github.com/Soul-Ninja/APIGuard) — compares API access across two identities and maps relationships between resources. [Live demo](https://apiguard-adhyan-25.vercel.app/?theme=light)
 - [**MagicMarket**](https://github.com/Adhyan-25/magicmarket) — finds APIs from plain-English descriptions and exposes the same search to AI agents through MCP. [Preview](https://magicmarket-app.vercel.app/)
 - [**GuideHub**](https://github.com/Adhyan-25/guidehub) — turns a GitHub repository into a reading guide with an architecture map and answers linked to exact lines of code. [Preview](https://guidehub-app.vercel.app/)
