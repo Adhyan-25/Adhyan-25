@@ -16,12 +16,14 @@ I’ve built projects across AI, backend systems, and frontend development. I li
 
 Backend systems · API design · Distributed computing · Caching · Search · Application security · Practical AI
 
-## Projects
+## Featured projects
 
-- [**APIGuard**](https://github.com/Soul-Ninja/APIGuard) — scans API authorization boundaries with two identities and maps resource relationships. [Live demo](https://apiguard-ten.vercel.app/)
-- [**Divagram**](https://github.com/Adhyan-25/Divagram) — compares purchases, savings goals, job offers, and relocations against a personal budget. [Live demo](https://divagram.vercel.app/)
-- [**UPI Fraud Pattern Detector**](https://github.com/Adhyan-25/upi-fraud-mern) — explores suspicious patterns in synthetic UPI transactions for human review. [UI preview](https://upi-fraud-mern.vercel.app/)
-- [**Smart Search Engine**](https://github.com/Adhyan-25/smart-search-engine) — experiments with autocomplete, caching, rate limits, and scalable search APIs. [Frontend preview](https://smart-search-engine-adhyan-25.vercel.app/)
+- [**Halodive**](https://github.com/Adhyan-25/halodive) — answers questions about your screen and runs Windows shortcuts by voice. [See it in action](https://github.com/Adhyan-25/halodive#readme)
+- [**Inference Engine**](https://github.com/Adhyan-25/inference-engine) — runs Qwen2.5-0.5B-Instruct offline on a Windows CPU with a C++20 transformer implementation and a Rust tokenizer.
+- [**Halo**](https://github.com/Adhyan-25/HALO) — routes steps between local and cloud AI models, checks citations, and retries failed steps. [Live demo](https://halo-adhyan-25.vercel.app/)
+- [**APIGuard**](https://github.com/Soul-Ninja/APIGuard) — compares API access across two identities and maps relationships between resources. [Live demo](https://apiguard-adhyan-25.vercel.app/?theme=light)
+- [**MagicMarket**](https://github.com/Adhyan-25/magicmarket) — finds APIs from plain-English descriptions and exposes the same search to AI agents through MCP. [Preview](https://magicmarket-app.vercel.app/)
+- [**GuideHub**](https://github.com/Adhyan-25/guidehub) — turns a GitHub repository into a reading guide with an architecture map and answers linked to exact lines of code. [Preview](https://guidehub-app.vercel.app/)
 
 ## 🧰 Skills & tools
 
