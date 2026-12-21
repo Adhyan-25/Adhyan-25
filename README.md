@@ -27,4 +27,12 @@ Backend systems · API design · Distributed computing · Caching · Search · A
 
 ## 🧰 Skills & tools
 
-[![Skills: Java, JavaScript, TypeScript, Python, React, Node.js, MongoDB, Redis, Docker, Git](https://skillicons.dev/icons?i=java,js,ts,py,react,nodejs,mongodb,redis,docker,git&perline=10)](https://skillicons.dev)
+<!-- portfolio-skills:start -->
+- **Languages:** C++20, Rust, C#
+- **AI and model workflows:** CPU LLM inference, Retrieval and source citations, Model Context Protocol (MCP), Whisper speech recognition
+- **Infrastructure and tooling:** CMake, GitHub Actions
+<!-- portfolio-skills:end -->
+
+[Full skills list on my portfolio](https://adhyan-25.vercel.app/#skills)
+
+[![Skills: Java, C++, Rust, C#, JavaScript, TypeScript, Python, React, Node.js, MongoDB, Redis, Docker, Git](https://skillicons.dev/icons?i=java,cpp,rust,cs,js,ts,py,react,nodejs,mongodb,redis,docker,git&perline=10)](https://skillicons.dev)
