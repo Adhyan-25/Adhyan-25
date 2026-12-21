@@ -28,9 +28,13 @@ Backend systems · API design · Distributed computing · Caching · Search · A
 ## 🧰 Skills & tools
 
 <!-- portfolio-skills:start -->
-- **Languages:** C++20, Rust, C#
-- **AI and model workflows:** CPU LLM inference, Retrieval and source citations, Model Context Protocol (MCP), Whisper speech recognition
-- **Infrastructure and tooling:** CMake, GitHub Actions
+- **Languages:** JavaScript, TypeScript, Python, Lua, C++20, Rust, C#
+- **Frontend and visualization:** React, Next.js, Responsive UI and accessibility, Tailwind CSS, shadcn/ui, D3.js, TanStack Query, React Router, React Hook Form, Zod
+- **Backend:** Node.js, Express.js, FastAPI and Flask, REST APIs, API security and authorization, BullMQ
+- **AI and model workflows:** LLM integration and model routing, Ollama, Cited output and validation workflows, CPU LLM inference, Retrieval and source citations, Model Context Protocol (MCP), Whisper speech recognition
+- **Databases and caching:** PostgreSQL, MongoDB, Mongoose, Redis, pgvector
+- **Infrastructure and tooling:** Docker, Docker Compose, Nginx, Vercel, Git, GitHub, CMake, GitHub Actions
+- **Computer science fundamentals:** Data structures and algorithms, Tries, LRU caches, Hashing and Bloom filters, Rate limiting, Distributed systems concepts
 <!-- portfolio-skills:end -->
 
 [Full skills list on my portfolio](https://adhyan-25.vercel.app/#skills)
